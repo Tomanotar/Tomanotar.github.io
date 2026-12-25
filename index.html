@@ -93,6 +93,10 @@
   .cap { position: absolute; left: 10px; bottom: 10px; font-size: 12px; font-weight: 700; background: rgba(8,10,16,.8); padding: 4px 9px; border-radius: 6px; }
 
   /* games */
+  .play-title { font-family: Fredoka; font-size: 20px; margin-top: 34px; }
+  .g-play { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+  .g-play .shot { aspect-ratio: 16 / 9; }
+  .play-credit { margin-top: 10px; color: var(--muted); font-size: 13px; }
   .games { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 32px; }
   .game { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; }
   .game img { aspect-ratio: 1 / 1; object-fit: cover; width: 100%; }
@@ -144,7 +148,8 @@
     .stats { grid-template-columns: repeat(2, 1fr); }
     .g-main { grid-template-columns: 1fr; grid-template-rows: auto; }
     .g-main .big { grid-row: auto; }
-    .g-4, .g-3 { grid-template-columns: repeat(2, 1fr); }
+    .g-4, .g-3, .g-play { grid-template-columns: repeat(2, 1fr); }
+    .g-play .cap { font-size: 10px; left: 6px; bottom: 6px; padding: 3px 6px; }
     .links { display: none; }
     .hero-shot { transform: none; }
   }
@@ -330,6 +335,31 @@
           <a class="btn btn-ghost" href="https://www.roblox.com/games/124418012577057" target="_blank" rel="noopener">Play on Roblox ↗</a>
         </div>
       </div>
+    </div>
+    <h3 class="play-title">Wizard Survival</h3>
+    <div class="gallery g-play">
+      <div class="shot"><img loading="lazy" src="img/wizard-play-1.jpg" alt="Wizard Survival: Tsunami, fireballs and electric zone"><span class="cap">Tsunami, fireballs and electric zone</span></div>
+      <div class="shot"><img loading="lazy" src="img/wizard-play-2.jpg" alt="Wizard Survival: Eight spells active at once"><span class="cap">Eight spells active at once</span></div>
+      <div class="shot"><img loading="lazy" src="img/wizard-play-3.jpg" alt="Wizard Survival: Level-up choices"><span class="cap">Level-up choices</span></div>
+      <div class="shot"><img loading="lazy" src="img/wizard-play-7.jpg" alt="Wizard Survival: Cursed City map"><span class="cap">Cursed City map</span></div>
+      <div class="shot"><img loading="lazy" src="img/wizard-play-8.jpg" alt="Wizard Survival: Garden map"><span class="cap">Garden map</span></div>
+      <div class="shot"><img loading="lazy" src="img/wizard-play-9.jpg" alt="Wizard Survival: Daycare map"><span class="cap">Daycare map</span></div>
+      <div class="shot"><img loading="lazy" src="img/wizard-play-4.jpg" alt="Wizard Survival: Backrooms map"><span class="cap">Backrooms map</span></div>
+      <div class="shot"><img loading="lazy" src="img/wizard-play-5.jpg" alt="Wizard Survival: Lobby"><span class="cap">Lobby</span></div>
+      <div class="shot"><img loading="lazy" src="img/wizard-play-6.jpg" alt="Wizard Survival: Lobby portals"><span class="cap">Lobby portals</span></div>
+    </div>
+    <p class="play-credit">Wizard art (icon and thumbnails) by @Pickle_remolacha (zarem.k)</p>
+    <h3 class="play-title">Adivina Mi Peluche</h3>
+    <div class="gallery g-play">
+      <div class="shot"><img loading="lazy" src="img/peluche-play-1.jpg" alt="Adivina Mi Peluche: Lobby"><span class="cap">Lobby</span></div>
+      <div class="shot"><img loading="lazy" src="img/peluche-play-2.jpg" alt="Adivina Mi Peluche: Pick your secret plushie"><span class="cap">Pick your secret plushie</span></div>
+      <div class="shot"><img loading="lazy" src="img/peluche-play-3.jpg" alt="Adivina Mi Peluche: Guess the rival's plushie"><span class="cap">Guess the rival's plushie</span></div>
+    </div>
+    <h3 class="play-title">Ways To Destroy Verity</h3>
+    <div class="gallery g-play">
+      <div class="shot"><img loading="lazy" src="img/verity-play-1.jpg" alt="Ways To Destroy Verity: Lava lake"><span class="cap">Lava lake</span></div>
+      <div class="shot"><img loading="lazy" src="img/verity-play-2.jpg" alt="Ways To Destroy Verity: Conveyor belt"><span class="cap">Conveyor belt</span></div>
+      <div class="shot"><img loading="lazy" src="img/verity-play-3.jpg" alt="Ways To Destroy Verity: Electroshock lab"><span class="cap">Electroshock lab</span></div>
     </div>
   </div>
 </section>
